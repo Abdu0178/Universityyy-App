@@ -1,1 +1,0 @@
-Universityy App жобасының құжаттары
